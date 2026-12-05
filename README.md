@@ -14,3 +14,6 @@ This section was added using a separate Git feature branch.
 - Better project organization.
 - Easier tracking of modifications.
 - Safer collaboration between developers.
+
+
+This project demonstrates how Git tracks changes using commits and branches.
